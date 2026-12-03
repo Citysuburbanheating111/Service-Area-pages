@@ -30,6 +30,7 @@ CSS = ['area-page.css', 'area-page-v3.css', 'live-chrome.css']
 IMAGES = (['5X6SBXHGCABFYFB3GFJ2CY4MYM.webp', '6FN1CP4RYC9MBCFR4H39DJ8HAE.webp', 'live/city-suburban-transparent-logo.png',
            'live/live-footer-logo.webp', 'live/american-standard-logo.png', 'v2/van-street.webp', 'v2/family-owned-seal.webp', 'v2/photo-ac-service.webp',
            'v2/photo-furnace-filter.webp']
+          + [f'brand-logos/{b}.png' for b in ('rheem', 'carrier', 'goodman', 'lennox', 'trane', 'bradford-white')]
           + [f'{img}.webp' for img, _, _ in v1.STEPS]
           + [f'areas/{f}' for f in os.listdir(os.path.join(ROOT, 'assets', 'areas')) if f.endswith('.webp')])
 
